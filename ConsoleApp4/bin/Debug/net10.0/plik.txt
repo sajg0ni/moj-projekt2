@@ -1,0 +1,3 @@
+Szponciciel: 100
+Szpont: 100
+Szponciciel: 100

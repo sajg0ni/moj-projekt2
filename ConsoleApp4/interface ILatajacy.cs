@@ -1,0 +1,4 @@
+﻿interface ILatajacy
+{
+    void Lec();
+}
